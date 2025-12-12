@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenditure Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to Expenditure Calculator</h1>
+    <p id="instr">You can calculate and visualise your expenditure here.</p>
+    <div class="items">
+        <p>Enter the details of the item.</p>
+        <input id="item" type="text" placeholder="Item name">
+        <input id="price" type="number" placeholder="Price of item">
+        <input id="quantity" type="number" placeholder="No of items">
+        <input id="date" type="date" placeholder="Date of purchase">
+        <button id="submit_item" type="submit">Submit</button>
+    </div>
+    <div class="show">
+    </div>
+    <div class="show_total"><p>Total expenditure is Rs <span id="t_exp"> 0</span></p></div>
+    <div class="bar"><p>@anish_enterprises</p></div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
